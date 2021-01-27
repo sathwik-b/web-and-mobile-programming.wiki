@@ -40,4 +40,4 @@ OUTPUT:
 
 OUTPUT: 
 
-     ![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%202/Documentation/output%203.png)
+   ![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%202/Documentation/output%203.png)
