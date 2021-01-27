@@ -1,7 +1,8 @@
 
-1) created an HTML page index.html
+1) Created an HTML page index.html.
+
     Added paragraphs,headings, ordered and unordered lists.
-    made use of <div>, <span> elements. And also 4 inline and block elements like <a>,<img>,<iframe> etc.
+    Made use of <div>, <span> elements. And also 4 inline and block elements like <a>,<img>,<iframe> etc.
 
    ![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%202/Documentation/code1-1.png)
 
