@@ -1,3 +1,4 @@
+In this ICP,
 
 1) Created an HTML page index.html.
 
