@@ -51,5 +51,6 @@ The output looks like this:
 
 ![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%204/documentation/gopt1.png)
 
+![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%204/documentation/gotp2.png)
 
 ![](https://github.com/sathwik-b/web-and-mobile-programming/blob/main/ICP%20-%204/documentation/gopt2.png)
